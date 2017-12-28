@@ -84,3 +84,13 @@ crtn.o
 * * GCC SSA
 * Linker script
 * Linux thread: NPTL, LinuxThreads
+
+
+espressif
+ENTRY : 
+SECTIONS:
+
+sysv abi
+* system V - general
+* arm eabi - for arm
+* riscv 
