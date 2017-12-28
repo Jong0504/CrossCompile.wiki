@@ -94,3 +94,5 @@ sysv abi
 * system V - general
 * arm eabi - for arm
 * riscv 
+
+emscripten and openrisc
