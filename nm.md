@@ -11,6 +11,8 @@ int x: 代表唯一個位置
 區域變數不是符號不表示一個記憶體位置
 只要是symbol就是記憶體位置
 
+
+//golbal variable:
 B: int i;
 b: static int i;
 D: int i = 1;
@@ -20,8 +22,13 @@ t: local symbol (function)
 B|b: zero (un-initialized)
 D|d: non-zero (initialized)
 
+//Local variable:
 local v + static ==> call frame (OS View: global stack)
 Local variable:
   call stack : int i; (it's variable, not symbol)
   call stack frame (registers): static int i; (it's symbol)
 
+ps:
+avoid to use the BSS section 
+- un-initialized symbols
+- static int i = -1; //Assign value to i avoid put to bss section
