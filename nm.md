@@ -95,4 +95,20 @@ sysv abi
 * arm eabi - for arm
 * riscv 
 
-emscripten and openrisc
+emscripten and openrisc LLVM
+linkit 7697
+
+javascript
+jerryscript virtual machine
+mcu
+
+
+-pedantic: gcc use standard c rule to compile code
+
+int my_ISR __attribute__ ((interrupt(IRQ)));
+: for bootloader
+
+
+weak:
+http://swaywang.blogspot.tw/2011/10/strong-symbol-and-weak-symbol.html
+
