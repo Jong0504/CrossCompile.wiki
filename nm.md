@@ -1,3 +1,7 @@
+`全域變數都被視為符號`
+`區域變數不是符號不表示一個記憶體位置`
+`只要是symbol就是記憶體位置`
+
 
 local symbol : static 
 global symbol: no static 
@@ -7,18 +11,16 @@ t: local symbol
 T: global symbol
 symbol : memory address
 int x: 代表唯一個位置
-全域變數都被視為符號
-區域變數不是符號不表示一個記憶體位置
-只要是symbol就是記憶體位置
 
 
-//golbal variable:
+
+//global variable:
 B: int i;
 b: static int i;
 D: int i = 1;
 d: static int i = 1;//非0
 
-t: local symbol (function)
+T|t: global/local symbol (function)
 B|b: zero (un-initialized)
 D|d: non-zero (initialized)
 
@@ -41,3 +43,10 @@ process A                            process A'
 text   --> copy-->                      text
 data   --> cow(copy on write) -->       data
 bss    --> copy-->                      bss
+
+
+
+Preface:
+1. how to write GNU C
+1. how to implement ld-linux
+1. gcc 
