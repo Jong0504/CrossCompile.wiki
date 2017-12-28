@@ -71,7 +71,16 @@ gcc linker (link crt1.o->crtn.o)
 CRT          gcc-lib
 crt1.o
 crti.o
-             crtbegin.o
+             crtbegin.o (init section)
 hello.o
-             crtend.o
+             crtend.o  (fini section)
 crtn.o
+
+* GNU C
+* ld-linux
+* gcc
+* * -f -m
+* * crt(C-runtime),gcc-lib
+* GCC SSA
+* Linker script
+* Linux thread: NPTL, LinuxThreads
