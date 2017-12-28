@@ -54,3 +54,24 @@ Preface:
         -fno-zero-initialized-in-bss : put un-initialized variable from bss to data section
         -fzero-initialized-in-bss
    -m : machine related command
+
+   crt(C-runtime),gcc-lib
+
+
+two categorizes:
+mmu vs no mmu
+crt1.o    crt0.o     
+
+crt1.o->crti.o->crtbegin.o->hello.o->crtend.o->crtn.o
+
+gcc compile
+gcc linker (link crt1.o->crtn.o)
+
+
+CRT          gcc-lib
+crt1.o
+crti.o
+             crtbegin.o
+hello.o
+             crtend.o
+crtn.o
