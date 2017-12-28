@@ -50,3 +50,7 @@ Preface:
 1. how to write GNU C
 1. how to implement ld-linux
 1. gcc 
+   -f : -fomit-frame-pointer--> don't put function pointer to register
+        -fno-zero-initialized-in-bss : put un-initialized variable from bss to data section
+        -fzero-initialized-in-bss
+   -m : machine related command
