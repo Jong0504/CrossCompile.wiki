@@ -81,6 +81,6 @@ crtn.o
 * gcc
 * * -f -m
 * * crt(C-runtime),gcc-lib
-* GCC SSA
+* * GCC SSA
 * Linker script
 * Linux thread: NPTL, LinuxThreads
