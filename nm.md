@@ -32,3 +32,12 @@ ps:
 avoid to use the BSS section 
 - un-initialized symbols
 - static int i = -1; //Assign value to i avoid put to bss section
+- why:
+  - OS need to do additional task to process this variable
+  - fork: BSS Section need to copy
+
+
+process A                            process A'
+text   --> copy-->                      text
+data   --> cow(copy on write) -->       data
+bss    --> copy-->                      bss
